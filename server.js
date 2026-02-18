@@ -2,7 +2,7 @@ import express from 'express';
 import bodyParser from 'body-parser';
 import dns from 'dns';
 import mongoose from 'mongoose';
-import { contactRoutes } from './routes/contactroutes.js';
+import { contactRoutes } from './routes/contactRoutes.js';
 import { userRoutes } from './routes/userRoutes.js';
 import dotenv from 'dotenv';
 dotenv.config({ path: '.env'});
